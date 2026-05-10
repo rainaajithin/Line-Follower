@@ -28,8 +28,9 @@ PID is a control method used to correct a robot’s movement by minimizing error
 📈 **Future Improvements**
 1. Add more sensors for better precision
 2. Auto callibaration of sensors for threshold
-3. Implement automatic PID tuning
-4. Integrate obstacle detection
+3. Build a custom PCB for smoother and faster line follower. 
+4. Implement automatic PID tuning
+5. Integrate obstacle detection
 
 ⚠️ **Troubleshooting**
 1. **Robot spinning in circles?** Your motor wires might be backward.
